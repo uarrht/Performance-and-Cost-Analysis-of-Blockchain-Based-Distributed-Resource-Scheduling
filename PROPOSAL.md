@@ -1,13 +1,6 @@
 # Performance and Cost Analysis of Blockchain-Based Distributed Resource Scheduling
 ### An Experimental Study of Scheduling Latency, Throughput, and Resource Consumption
 
-## 組員
-- B14902014 張祐瑋
-
-## Slide 和 Report 連結
-- Slide：本次交付的 10 頁期末簡報（隨本提案與報告一同提供於本對話）
-- Report：[完整實驗數據、分析與圖表](results/experimental-results-analysis.md)
-
 ## 授權
 - 本提案與報告為課程專題成果；目前未另行指定開放授權。
 - Hyperledger Besu、相關套件及引用資料仍依各自原授權與來源條款使用。
@@ -41,7 +34,7 @@
 - 50-job、2 Worker、20 jobs/s 的三輪平均中，中央式吞吐量為 3.720 jobs/s、Besu 為 0.457 jobs/s；平均總耗時分別為 13.75 秒與 110.12 秒。
 - Besu 在本機試驗的 5–40 jobs/s 負載區間，平均吞吐量約為 0.427–0.457 jobs/s；7 節點相較 4 節點只有小幅吞吐量差異，CPU、網路與資料成長較高。
 - 結果來自單台 Apple Silicon MacBook 的 Docker 私有網路；Worker 為合約內的邏輯資源模型，並非多台實體機器，也沒有實際執行大量工作。
-- 已完成的實驗結果、逐輪數據、分析與圖表見[實驗報告](results/experimental-results-analysis.md)。已放棄的 100-job 配對試驗不納入結論。
+- 已完成的實驗結果、逐輪數據、分析與圖表見實驗報告。
 
 ## 已完成工作範圍
 
