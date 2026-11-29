@@ -1,0 +1,15 @@
+metric,central_value,blockchain_value,unit,notes
+jobs per seed,50,50,jobs,All jobs completed in every chain run
+seeds,"42, 43, 44","42, 43, 44",seed,Identical workload generation parameters
+mean wall makespan,13.754276666666668,110.12233333333333,seconds,Three runs; mean across seeds
+median wall makespan,13.157869,116.28,seconds,Median across seeds
+mean throughput,3.720269,0.4572673333333333,jobs/second,Measured using wall-clock time
+mean p95 end-to-end latency,10.596132333333333,97.914099,seconds,Mean of per-run P95 values
+mean queue wait,3.296339666666667,36.16666666666667,seconds,Chain timestamp resolution is 5 seconds
+mean submission inclusion latency,N/A,6003.731666666667,milliseconds,Average transaction inclusion time
+mean sampled CPU across validators and RPC,N/A,5.1264666666666665,percent,Docker stats sampled every 2 seconds
+maximum sampled node CPU,N/A,48.16,percent,Highest single-container sample
+per-run peak memory of busiest container,N/A,765.1-778.0,MiB,Across four validators and RPC node
+mean network received,N/A,2.5566666666666666,MB,Sum of Docker reported RX deltas across five nodes
+mean network sent,N/A,2.6633333333333336,MB,Sum of Docker reported TX deltas across five nodes
+mean Besu data directory growth,N/A,2.814224,MB,Sum of /opt/besu/data growth across five nodes
