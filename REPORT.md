@@ -1,6 +1,5 @@
 # 區塊鏈式分散式資源排程：效能與成本實驗報告
 
-**作者：張祐瑋｜學號：B14902014**  
 **English title: Performance and Cost Analysis of Blockchain-Based Distributed Resource Scheduling**  
 **版本日期：2026 年 11 月 29 日**  
 **授權：本報告未另行指定開放授權；引用之軟體與資料依原授權使用。**
