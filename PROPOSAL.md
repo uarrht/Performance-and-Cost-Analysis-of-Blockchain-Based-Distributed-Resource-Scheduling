@@ -1,8 +1,7 @@
 # Performance and Cost Analysis of Blockchain-Based Distributed Resource Scheduling
-### An Experimental Study of Scheduling Latency, Throughput, and Resource Consumption
+*An Experimental Study of Scheduling Latency, Throughput, and Resource Consumption*
 
-## 組員
-- 個人專題
+**個人課程專題**
 
 ## 專題資料
 - [專題程式與彙整數據](https://github.com/uarrht/Performance-and-Cost-Analysis-of-Blockchain-Based-Distributed-Resource-Scheduling)
@@ -11,8 +10,6 @@
 ## 授權
 - 本提案與報告為課程專題成果。目前未另行指定開放授權。
 - Hyperledger Besu、相關套件及引用資料仍依各自原授權與來源條款使用。
-
-# Proposal
 
 ## Introduction｜研究問題與貢獻
 

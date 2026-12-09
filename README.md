@@ -1,6 +1,6 @@
 # Performance and Cost Analysis of Blockchain-Based Distributed Resource Scheduling
 
-[研究提案](PROPOSAL.md) · [完整報告與逐輪結果](REPORT.md) · [程式碼](src/) · [實驗資料](data/)
+[研究提案](PROPOSAL.md) · [完整報告與逐輪結果](REPORT.md)
 
 **核心問題**　跨校共享運算資源時，如果每次預留都要經過多方驗證，一批工作要多等多久？這些等待能解決哪些爭議？
 
@@ -24,13 +24,15 @@
 
 三個 seed 的每輪鏈上工作均完成。鏈上總耗時範圍為 97.42–116.66 秒，P95 完成延遲範圍為 85.06–104.40 秒。方向在三次試驗中一致，表示差異並非只由單一 seed 造成。不過三次重複仍屬初步樣本。
 
-### 如何核對結果
+## 如何核對結果
 
 先在 Worker 彙整表選取相同 Worker 數。每輪完成率為完成件數除以該輪經過秒數，再對三輪取算術平均。以未四捨五入的平均值計算，4 Workers 時中央式完成率為 Besu 的 **9.16 倍**。不能直接以 50 除以平均耗時重建平均完成率。
 
 主比較和其他表格共用部分基準輪次，合計樣本時須去重。核對驗證者差異時，按相同 seed 配對，再對三組差值取平均。公開彙整表可檢查主要數字，完整部署另需網路設定、合約部署步驟與執行環境。
 
-- [load-intensity-50jobs-summary.csv](data/load-intensity-50jobs-summary.csv)
-- [summary-50jobs-3seeds.csv](data/summary-50jobs-3seeds.csv)
-- [validator-count-50jobs-summary.csv](data/validator-count-50jobs-summary.csv)
-- [worker-count-50jobs-3seeds-summary.csv](data/worker-count-50jobs-3seeds-summary.csv)
+## 資料檔案
+
+- `load-intensity-50jobs-summary.csv`
+- `summary-50jobs-3seeds.csv`
+- `validator-count-50jobs-summary.csv`
+- `worker-count-50jobs-3seeds-summary.csv`
